@@ -117,7 +117,7 @@ set global binlog_row_image = "FULL" ;
 | DATE             | DATE            |                           |
 | DATETIME[(fsp)]  | DATETIME[(fsp)] |                           |
 | TIMESTAMP[(fsp)] | DATETIME[(fsp)] | Doris 没有 TIMESTAMP 类型 |
-| TIME[(fsp)]      | VARCHAR(16)     |                           |
+| TIME[(fsp)]      | VARCHAR         |                           |
 | YEAR[(4)]        | INT             |                           |
 
 ### 字符串类型

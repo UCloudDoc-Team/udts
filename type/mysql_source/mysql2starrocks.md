@@ -117,7 +117,7 @@ set global binlog_row_image = "FULL" ;
 | DATE | DATE | |
 | DATETIME[(fsp)] | DATETIME | v3.3.5 及以上版本支持精确到微秒 |
 | TIMESTAMP[(fsp)] | BIGINT | |
-| TIME[(fsp)] | VARCHAR(16) | |
+| TIME[(fsp)] | VARCHAR     | |
 | YEAR[(4)] | INT | |
 
 ### 字符串类型
